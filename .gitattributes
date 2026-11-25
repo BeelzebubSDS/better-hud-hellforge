@@ -1,0 +1,6 @@
+* text=auto
+*.sh text eol=lf
+*.png binary
+source/game_facts.h linguist-generated=true -diff
+source/game_facts_data.c linguist-generated=true -diff
+source/third/** linguist-vendored=true

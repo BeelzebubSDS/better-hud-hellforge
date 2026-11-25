@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "beelzebub.better-hud",
+  "name": "Beelzebub's Better Hud",
+  "version": "0.1.9",
+  "description": "A floating 3D HUD beside your diver (weapon, health, stamina and backpack arcs; rounds, magazines, grenades and stims; weapon setting, fire mode and zeroing icons), the stratagem list floating beside you with a mouse-wheel pick, stratagem timers, squadmates' marker colours, additions to the game's own HUD (rounds and setting icons on the weapon panel, a reticle for the AMR and backpack-fed weapons, a kill pop, a squad panel with status, boosters, called stratagems and supplies) and world markers (throw arc, landing marker and blast area, throw range, strike zones, death marker, enemy reinforcements). Options in the Vanilla Plus Megapack's menu (MODS > Better Hud ...) or beelzebubs-better-hud.ini.",
+  "gameplay": false,
+  "code": {
+    "dll": "beelzebubs_better_hud.dll",
+    "sdk": 7
+  }
+}
